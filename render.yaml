@@ -19,3 +19,6 @@ services:
       - path: /mk/*
         name: Cache-Control
         value: no-cache
+      - path: /son/*
+        name: Cache-Control
+        value: no-cache
