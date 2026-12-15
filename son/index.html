@@ -13,6 +13,9 @@
      решение Елены 01.12.2026 08:00 («на лендинге, в личном кабинете,
      в письме после оплаты»).
 
+     • 15.12.2026 ПРОДАЖИ ЗАКРЫТЫ (Елена, «Тех часть» 2744): все 5 кнопок
+       оплаты → «Предзапись на курс» = бот, лист ожидания waitlist_vd.
+       Чтобы открыть снова — вернуть ссылки /buy/6b645982… (git revert).
      • Название стоит в 6 местах: title, description, og:title,
        надзаголовок, карточка цены, липкая панель.
      • Оплата: все кнопки — обычные ссылки <a> на
@@ -501,7 +504,7 @@ html.js .rv:not(.is-in){opacity:0;transform:translateY(10px)}
 <section class="hero" id="top">
   <div class="hero__bar">
     <p class="brand">Anna&nbsp;<b>Romeo</b></p>
-    <a class="btn hero__bar-cta" href="https://lk.annaromeovastu.com/buy/6b645982-0294-4646-8929-530c8686c0e3?currency=RUB">Занять место на&nbsp;практикуме</a>
+    <a class="btn hero__bar-cta" href="https://t.me/annaromeo_vastu_bot?start=waitlist_vd">Предзапись на&nbsp;курс</a>
   </div>
   <div class="hero__grid">
     <div>
@@ -509,8 +512,8 @@ html.js .rv:not(.is-in){opacity:0;transform:translateY(10px)}
       <h1 class="hero__h1">Сон&nbsp;— ваш единственный настоящий ресурс. <span class="hero__h1-b">Если спальня его забирает, не&nbsp;помогут ни&nbsp;отпуск, ни&nbsp;кофе, ни&nbsp;мотивация</span></h1>
       <p class="hero__sub">Практикум по&nbsp;спальням с&nbsp;архитектором и&nbsp;дизайнером Анной Ромео: разберёте свою спальню по&nbsp;<span class="nw">Васту-карте</span>, подберёте решения по&nbsp;кровати и&nbsp;текстилю и&nbsp;за&nbsp;неделю спокойно внедрите их с&nbsp;личной поддержкой Анны. <b class="nw">3–12&nbsp;января&nbsp;2027.</b></p>
       <div class="cta">
-        <a class="btn" href="https://lk.annaromeovastu.com/buy/6b645982-0294-4646-8929-530c8686c0e3?currency=RUB">Занять место на&nbsp;практикуме</a>
-        <p class="cta__note"><span class="nw">3–12&nbsp;января 2027</span> · 9&nbsp;900&nbsp;₽ · с&nbsp;личной поддержкой Анны</p>
+        <a class="btn" href="https://t.me/annaromeo_vastu_bot?start=waitlist_vd">Предзапись на&nbsp;курс Васту-дизайн</a>
+        <p class="cta__note">Продажи практикума закрыты. Оставьте почту&nbsp;— напишем, когда откроется набор на&nbsp;курс <span class="nw">«Васту-дизайн».</span></p>
       </div>
     </div>
     <figure class="frame frame--hero">
@@ -659,7 +662,8 @@ html.js .rv:not(.is-in){opacity:0;transform:translateY(10px)}
         <li><strong>Понятный простой гайд по&nbsp;текстилю и&nbsp;шторам в&nbsp;спальне</strong>&nbsp;— что, где и&nbsp;как оформить: постельное бельё, текстиль, шторы, ковры, декор</li>
       </ul>
       <p class="price__note">Доступ к&nbsp;урокам и&nbsp;записям в&nbsp;личном кабинете сохраняется после окончания практикума до&nbsp;3&nbsp;февраля 2027&nbsp;года.</p>
-      <a class="btn btn--wide" href="https://lk.annaromeovastu.com/buy/6b645982-0294-4646-8929-530c8686c0e3?currency=RUB">Занять место на&nbsp;практикуме</a>
+      <p class="price__note">Продажи практикума закрыты. Оставьте почту&nbsp;— напишем, когда откроется набор на&nbsp;курс <span class="nw">«Васту-дизайн».</span></p>
+      <a class="btn btn--wide" href="https://t.me/annaromeo_vastu_bot?start=waitlist_vd">Предзапись на&nbsp;курс Васту-дизайн</a>
     </div>
   </div>
 </section>
@@ -703,8 +707,8 @@ html.js .rv:not(.is-in){opacity:0;transform:translateY(10px)}
     <h2 class="title">Начните 2027&nbsp;год со&nbsp;спальни, в&nbsp;которой вы <em>действительно</em> отдыхаете</h2>
     <p class="lead">Десять дней январских каникул&nbsp;— чтобы спокойно разобрать свою спальню вместе с&nbsp;Анной и&nbsp;сделать первые шаги без&nbsp;ремонта, спешки и&nbsp;догадок.</p>
     <div class="cta">
-      <a class="btn" href="https://lk.annaromeovastu.com/buy/6b645982-0294-4646-8929-530c8686c0e3?currency=RUB">Занять место на&nbsp;практикуме</a>
-      <p class="cta__note"><span class="nw">3–12&nbsp;января 2027</span> · 9&nbsp;900&nbsp;₽</p>
+      <a class="btn" href="https://t.me/annaromeo_vastu_bot?start=waitlist_vd">Предзапись на&nbsp;курс Васту-дизайн</a>
+      <p class="cta__note">Продажи практикума закрыты</p>
     </div>
   </div>
 </section>
@@ -750,9 +754,9 @@ html.js .rv:not(.is-in){opacity:0;transform:translateY(10px)}
 </footer>
 
 <!-- Липкая панель оплаты. Без скрипта остаётся скрытой (hidden) — кнопки в тексте работают и так. -->
-<aside class="sticky" id="sticky" aria-label="Оплата практикума" hidden>
-  <p class="sticky__meta">Сон. Васту. Дизайн<br><span class="nw">3–12&nbsp;января · 9&nbsp;900&nbsp;₽</span></p>
-  <a class="btn" href="https://lk.annaromeovastu.com/buy/6b645982-0294-4646-8929-530c8686c0e3?currency=RUB">Занять место на&nbsp;практикуме</a>
+<aside class="sticky" id="sticky" aria-label="Предзапись на курс" hidden>
+  <p class="sticky__meta">Сон. Васту. Дизайн<br><span class="nw">Продажи закрыты</span></p>
+  <a class="btn" href="https://t.me/annaromeo_vastu_bot?start=waitlist_vd">Предзапись на&nbsp;курс</a>
 </aside>
 
 <!-- Модуль 1: появление блоков. Ставит js-ok; если упадёт раньше —
