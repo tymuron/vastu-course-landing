@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Анна Ромео - дизайн интерьера и архитектура по Васту</title>
+<meta name="description" content="Полный дизайн-проект по Васту, Васту дизайн-концепции и консультации от дизайнера-архитектора Анны Ромео. Квартиры, дома и виллы с 2010 года.">
+<style>
+@font-face{font-family:'Cormorant';src:url('../assets/fonts/cormorant-cyrillic-400.woff2') format('woff2');font-weight:400;font-display:swap;unicode-range:U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Cormorant';src:url('../assets/fonts/cormorant-latin-400.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Cormorant';src:url('../assets/fonts/cormorant-cyrillic-400-italic.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap;unicode-range:U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Cormorant';src:url('../assets/fonts/cormorant-latin-400-italic.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Cormorant';src:url('../assets/fonts/cormorant-cyrillic-500.woff2') format('woff2');font-weight:500;font-display:swap;unicode-range:U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Cormorant';src:url('../assets/fonts/cormorant-latin-500.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Vela Sans';src:url('../assets/fonts/VelaSans-Light.woff2') format('woff2');font-weight:300;font-display:swap}
+@font-face{font-family:'Vela Sans';src:url('../assets/fonts/VelaSans-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Vela Sans';src:url('../assets/fonts/VelaSans-Medium.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Manrope';src:url('../assets/fonts/manrope-cyrillic-400.woff2') format('woff2');font-weight:400;font-display:swap;unicode-range:U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Manrope';src:url('../assets/fonts/manrope-cyrillic-500.woff2') format('woff2');font-weight:500;font-display:swap;unicode-range:U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+
+:root{
+  --burgundy:#422326;--burgundy-deep:#2E1619;--burgundy-line:#5E3A3D;
+  --gold:#CABC90;--gold-deep:#A08D5C;--gold-ink:#77663C;
+  --cream:#F4F2ED;--cream-2:#EAE5DB;--ink:#33201F;--ink-soft:#6E5A54;
+  --on-dark:#F0EBE2;--on-dark-soft:rgba(240,235,226,.72);
+  --serif:'Cormorant',Georgia,'Times New Roman',serif;
+  --sans:'Manrope','Vela Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --pad:clamp(20px,5vw,72px);--maxw:1320px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-weight:400;font-size:clamp(16px,1.15vw,17.5px);line-height:1.65;color:var(--ink);background:var(--cream);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 var(--pad)}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-ink);font-weight:500}
+.dark .eyebrow{color:var(--gold)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;letter-spacing:.005em}
+h2{font-size:clamp(34px,4.4vw,62px)}
+h3{font-size:clamp(24px,2.2vw,32px)}
+.lead{font-size:clamp(17px,1.4vw,20px);color:var(--ink-soft);max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 30px;font:500 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;border:1px solid var(--burgundy);background:var(--burgundy);color:var(--on-dark);cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.btn:hover{background:var(--burgundy-deep);border-color:var(--burgundy-deep)}
+.btn.ghost{background:transparent;color:var(--burgundy)}
+.btn.ghost:hover{background:var(--burgundy);color:var(--on-dark)}
+.dark .btn{background:var(--gold);border-color:var(--gold);color:var(--burgundy-deep)}
+.dark .btn:hover{background:#d8cca4}
+.dark .btn.ghost{background:transparent;color:var(--on-dark);border-color:rgba(240,235,226,.55)}
+.dark .btn.ghost:hover{background:var(--on-dark);color:var(--burgundy-deep)}
+.textlink{font:500 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--burgundy);text-decoration:none;border-bottom:1px solid var(--gold-deep);padding-bottom:6px}
+section{padding:clamp(72px,10vw,140px) 0}
+.rule{width:56px;height:1px;background:var(--gold-deep);margin:22px 0 26px}
+.dark .rule{background:var(--gold)}
+
+/* header */
+.hdr{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:24px}
+.logo{font-family:var(--serif);font-size:24px;letter-spacing:.28em;text-decoration:none;color:var(--on-dark);white-space:nowrap}
+.logo small{display:block;font:400 9.5px/1.4 var(--sans);letter-spacing:.3em;opacity:.75;margin-top:2px}
+.nav{display:flex;align-items:center;gap:clamp(14px,1.8vw,30px)}
+.nav>a,.nav .dd>a,.nav>span{display:inline-block;line-height:1;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--on-dark);white-space:nowrap}
+.nav>span{opacity:.55;cursor:default}
+.nav>span i{font-style:normal;font-size:10px;letter-spacing:.14em;margin-left:4px;color:var(--gold)}
+.nav .btn{display:inline-flex;line-height:1;min-height:42px;padding:0 20px;font-size:11.5px;background:transparent;border-color:rgba(240,235,226,.6);color:var(--on-dark)}
+.dd{position:relative}
+.dd-menu{position:absolute;top:100%;left:-24px;padding:22px 24px 18px;min-width:300px;background:var(--cream);box-shadow:0 18px 40px rgba(46,22,25,.16);opacity:0;visibility:hidden;transform:translateY(8px);transition:.25s}
+.dd:hover .dd-menu,.dd:focus-within .dd-menu{opacity:1;visibility:visible;transform:none}
+.dd-menu a{display:block;text-decoration:none;color:var(--ink);font-size:14.5px;padding:7px 0;border-bottom:1px solid var(--cream-2)}
+.dd-menu a:last-child{border:0}
+.dd-menu a.main{font-family:var(--serif);font-size:22px;color:var(--burgundy);padding-bottom:10px}
+.hdr.solid{background:var(--cream);box-shadow:0 1px 0 rgba(51,32,31,.08)}
+.hdr.solid .logo,.hdr.solid .nav>a,.hdr.solid .nav .dd>a,.hdr.solid .nav>span{color:var(--ink)}
+.hdr.solid .nav .btn{border-color:var(--burgundy);background:var(--burgundy);color:var(--on-dark)}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;color:var(--on-dark)}
+.hdr.solid .burger{color:var(--ink)}
+.burger span{display:block;width:24px;height:1px;background:currentColor;margin:6px auto}
+.mnav{display:none}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--on-dark);padding:140px 0 clamp(48px,7vw,96px)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(46,22,25,.78) 0%,rgba(46,22,25,.5) 42%,rgba(46,22,25,.12) 75%,rgba(46,22,25,0) 100%),linear-gradient(180deg,rgba(46,22,25,.5) 0%,rgba(46,22,25,0) 22%,rgba(46,22,25,0) 60%,rgba(46,22,25,.7) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.hero h1{font-size:clamp(44px,6.6vw,96px);max-width:15ch;margin:18px 0 26px}
+.hero p{max-width:58ch;color:var(--on-dark-soft);font-size:clamp(16.5px,1.3vw,19px)}
+.hero .btns{display:flex;flex-wrap:wrap;gap:14px;margin:34px 0 44px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;padding-top:22px;border-top:1px solid rgba(240,235,226,.22);font-size:13px;letter-spacing:.08em;color:var(--on-dark-soft)}
+.facts b{font-weight:500;color:var(--on-dark)}
+
+/* flagship */
+.flag{display:grid;grid-template-columns:1fr 1.08fr;gap:clamp(40px,6vw,96px);align-items:start}
+.flag .text p{margin-bottom:18px}
+.flag dl{margin:30px 0 34px;border-top:1px solid var(--cream-2)}
+.flag dt{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink);font-weight:500;padding-top:20px}
+.flag dd{padding:8px 0 20px;border-bottom:1px solid var(--cream-2)}
+.price{font-family:var(--serif);font-size:clamp(34px,3.4vw,48px);color:var(--burgundy);line-height:1.1}
+.price small{font-family:var(--sans);font-size:14px;color:var(--ink-soft);margin-left:8px}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic .tall{grid-row:span 2;aspect-ratio:auto}
+.mosaic figure{overflow:hidden;background:var(--cream-2)}
+.mosaic figure:nth-child(1){grid-row:span 2}
+.mosaic figure:nth-child(2),.mosaic figure:nth-child(3){aspect-ratio:4/5}
+.mosaic figure:nth-child(4){grid-column:span 2;aspect-ratio:16/10}
+
+/* projects */
+.projects{background:var(--cream-2)}
+.phead{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:clamp(36px,5vw,64px);flex-wrap:wrap}
+.cards{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:clamp(14px,1.6vw,22px)}
+.card{position:relative;display:block;text-decoration:none;color:var(--on-dark);overflow:hidden;aspect-ratio:3/4}
+.card:first-child{aspect-ratio:auto}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.19,1,.22,1)}
+.card:hover img{transform:scale(1.04)}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(46,22,25,0) 45%,rgba(46,22,25,.82) 100%)}
+.card .cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:clamp(20px,2.4vw,32px)}
+.card .cap h3{font-size:clamp(26px,2.4vw,36px);margin:8px 0 8px}
+.card .cap p{font-size:13.5px;letter-spacing:.06em;color:var(--on-dark-soft)}
+.card .tag{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+
+/* approach */
+.approach{background:var(--burgundy);color:var(--on-dark)}
+.approach h2{max-width:26ch}
+.approach .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,96px);margin-top:clamp(40px,5vw,64px);align-items:start}
+.approach p{color:var(--on-dark-soft);margin-bottom:18px}
+.pillars{margin-top:34px;display:grid;gap:0;border-top:1px solid var(--burgundy-line)}
+.pillars div{padding:20px 0;border-bottom:1px solid var(--burgundy-line);display:grid;grid-template-columns:40px 1fr;gap:16px}
+.pillars span{font-family:var(--serif);font-size:22px;color:var(--gold)}
+.pillars b{display:block;font-family:var(--serif);font-weight:400;font-size:24px;color:var(--on-dark);margin-bottom:4px}
+.pillars div p{margin:0;font-size:15.5px}
+.video{position:relative;aspect-ratio:4/5;background:#1f0f11;overflow:hidden;cursor:pointer}
+.video img{width:100%;height:100%;object-fit:cover;opacity:.88;transition:opacity .3s}
+.video:hover img{opacity:1}
+.video .play{position:absolute;left:50%;top:50%;width:92px;height:92px;margin:-46px 0 0 -46px;border-radius:50%;border:1px solid rgba(240,235,226,.8);display:flex;align-items:center;justify-content:center;background:rgba(46,22,25,.35);backdrop-filter:blur(2px)}
+.video .play::before{content:"";border-left:18px solid var(--on-dark);border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vcap{margin-top:16px;font-size:14px;color:var(--on-dark-soft)}
+
+/* formats */
+.formats .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2vw,28px);margin-top:clamp(36px,5vw,60px)}
+.fcard{display:flex;flex-direction:column;background:#fff;border:1px solid var(--cream-2)}
+.fcard figure{aspect-ratio:4/3;overflow:hidden;background:var(--cream-2)}
+.fcard figure img{width:100%;height:100%;object-fit:cover}
+.fcard figure.page{background:#fff;padding:14px}
+.fcard figure.page img{object-fit:contain}
+.fcard .btn{letter-spacing:.1em;font-size:12px;padding:0 14px}
+.card img.bottom{object-position:50% 100%}
+.fcard .body{padding:28px 28px 30px;display:flex;flex-direction:column;flex:1}
+.fcard h3{color:var(--burgundy);margin-bottom:14px}
+.fcard p{font-size:15.5px;color:var(--ink-soft);flex:1}
+.fcard .fprice{font-family:var(--serif);font-size:30px;color:var(--ink);margin:22px 0 20px}
+.fcard .btn{width:100%}
+.all{margin-top:40px;text-align:center}
+
+/* reviews */
+.reviews{background:var(--cream-2)}
+.rv{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(18px,2vw,28px);margin-top:clamp(36px,5vw,60px)}
+.rv blockquote{background:var(--cream);padding:clamp(28px,3vw,44px);position:relative}
+.rv blockquote::before{content:"«";font-family:var(--serif);font-size:72px;line-height:.6;color:var(--gold-deep);display:block;margin-bottom:12px}
+.rv blockquote p{font-family:var(--serif);font-size:clamp(20px,1.6vw,23px);line-height:1.42;color:var(--ink)}
+.rv cite{display:block;margin-top:22px;font-style:normal;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-ink)}
+
+/* learning */
+.learn .box{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(40px,6vw,96px);align-items:start}
+.learn ul{list-style:none;border-top:1px solid var(--cream-2)}
+.learn li{padding:26px 0;border-bottom:1px solid var(--cream-2)}
+.learn li b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(24px,2vw,30px);color:var(--burgundy);margin-bottom:6px}
+.learn li span{color:var(--ink-soft)}
+.learn .btn{margin-top:34px}
+
+/* form */
+.form{background:var(--burgundy-deep);color:var(--on-dark)}
+.form .box{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,6vw,96px)}
+.form p.lead{color:var(--on-dark-soft)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
+form .full{grid-column:1/-1}
+label{display:block;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+input,select,textarea{width:100%;font:400 16px/1.4 var(--sans);color:var(--on-dark);background:transparent;border:0;border-bottom:1px solid rgba(240,235,226,.35);padding:10px 0 12px;border-radius:0;outline:none;transition:border-color .2s}
+input:focus,select:focus,textarea:focus{border-color:var(--gold)}
+input::placeholder,textarea::placeholder{color:rgba(240,235,226,.42)}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--gold) 50%),linear-gradient(135deg,var(--gold) 50%,transparent 50%);background-position:calc(100% - 12px) 55%,calc(100% - 6px) 55%;background-size:6px 6px;background-repeat:no-repeat}
+select option{color:var(--ink)}
+textarea{resize:vertical;min-height:84px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips label{margin:0;padding:10px 16px;border:1px solid rgba(240,235,226,.3);font-size:12px;letter-spacing:.08em;text-transform:none;color:var(--on-dark-soft);cursor:pointer;transition:.2s}
+.chips input:checked+label{border-color:var(--gold);color:var(--burgundy-deep);background:var(--gold)}
+.consent{display:flex;gap:12px;align-items:flex-start;font-size:13.5px;color:var(--on-dark-soft)}
+.consent input{width:18px;height:18px;margin-top:3px;flex:none;accent-color:var(--gold)}
+.consent a{color:var(--gold)}
+.thanks{display:none;grid-column:1/-1;font-family:var(--serif);font-size:28px;color:var(--gold)}
+form.sent>*:not(.thanks){display:none}
+form.sent .thanks{display:block}
+
+/* footer */
+footer{background:var(--burgundy-deep);color:var(--on-dark-soft);border-top:1px solid var(--burgundy-line);padding:56px 0 40px;font-size:14px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1.2fr;gap:40px}
+footer .logo{color:var(--on-dark)}
+footer nav a{display:block;text-decoration:none;padding:4px 0}
+footer nav a:hover,footer .legal a:hover{color:var(--gold)}
+footer .legal{margin-top:44px;padding-top:22px;border-top:1px solid var(--burgundy-line);display:flex;flex-wrap:wrap;gap:8px 26px;font-size:12.5px;opacity:.85}
+footer .legal a{text-decoration:none}
+
+/* reveal */
+.rv-in{opacity:0;transform:translateY(24px);transition:opacity 1s cubic-bezier(.19,1,.22,1),transform 1s cubic-bezier(.19,1,.22,1)}
+.rv-in.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv-in{opacity:1;transform:none;transition:none}.card img{transition:none}}
+
+/* responsive */
+@media (max-width:1180px){.nav>a,.nav .dd,.nav>span{display:none}.burger{display:block}
+  .mnav{position:fixed;inset:72px 0 0 0;background:var(--cream);z-index:49;padding:28px var(--pad);overflow:auto}
+  .mnav.open{display:block}
+  .mnav a,.mnav span{display:block;font-family:var(--serif);font-size:28px;text-decoration:none;color:var(--ink);padding:12px 0;border-bottom:1px solid var(--cream-2)}
+  .mnav span{opacity:.5}.mnav .sub a{font-family:var(--sans);font-size:15px;padding:9px 0 9px 16px}
+  .mnav .btn{margin-top:26px;width:100%;font-family:var(--sans);font-size:13px;color:var(--on-dark)}}
+@media (max-width:900px){
+  .flag,.approach .grid,.learn .box,.form .box{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}.card,.card:first-child{aspect-ratio:4/5}
+  .formats .grid,.rv{grid-template-columns:1fr}
+  footer .cols{grid-template-columns:1fr}
+  .video{aspect-ratio:4/5}
+}
+@media (max-width:560px){
+  .nav .btn{display:none}
+  .hero{padding-top:110px}
+  .hero::after{background:linear-gradient(180deg,rgba(46,22,25,.72) 0%,rgba(46,22,25,.62) 45%,rgba(46,22,25,.8) 100%)}
+  .hero>img{object-position:70% 50%}
+  .hero .eyebrow{display:none}
+  .hero .btns .btn{width:100%}
+  form{grid-template-columns:1fr}
+  .mosaic{gap:8px}
+  .facts{font-size:12.5px;gap:8px 18px}
+}
+</style>
+</head>
+<body>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="logo" href="#top">ANNA ROMEO<small>ДИЗАЙН И АРХИТЕКТУРА ПО ВАСТУ</small></a>
+    <nav class="nav" aria-label="Главное меню">
+      <a href="#projects">Проекты</a>
+      <div class="dd">
+        <a href="#formats">Услуги и цены</a>
+        <div class="dd-menu">
+          <a class="main" href="#formats">Васту дизайн-концепция</a>
+          <a href="#flagship">Дизайн-проект</a>
+          <a href="#formats">Проект декорирования</a>
+          <a href="#formats">Васту-консультация</a>
+          <a href="#formats">Другие услуги</a>
+          <a href="#formats">Особые проекты</a>
+        </div>
+      </div>
+      <a href="#learn">Обучение</a>
+      <a href="https://karta.annaromeovastu.com" target="_blank" rel="noopener">Конструктор карты</a>
+      <span>Васту-портал<i>скоро</i></span>
+      <a href="#about">Об Анне</a>
+      <a class="btn" href="#zayavka">Оставить заявку</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="mnav" id="mnav">
+  <a href="#projects">Проекты</a>
+  <a href="#formats">Услуги и цены</a>
+  <div class="sub">
+    <a href="#formats">Васту дизайн-концепция</a>
+    <a href="#flagship">Дизайн-проект</a>
+    <a href="#formats">Проект декорирования</a>
+    <a href="#formats">Васту-консультация</a>
+    <a href="#formats">Другие услуги</a>
+    <a href="#formats">Особые проекты</a>
+  </div>
+  <a href="#learn">Обучение</a>
+  <a href="https://karta.annaromeovastu.com" target="_blank" rel="noopener">Конструктор карты</a>
+  <span>Васту-портал · скоро</span>
+  <a href="#about">Об Анне</a>
+  <a class="btn" href="#zayavka">Оставить заявку</a>
+</div>
+
+<main id="top">
+
+<!-- 1. Первый экран -->
+<section class="hero dark">
+  <img src="img/hero-villa-gostinaya.jpg" alt="Гостиная Villa Rosa, исторической виллы 1911 года в Барселоне" fetchpriority="high">
+  <div class="wrap">
+    <div class="eyebrow">ANNA ROMEO · ДИЗАЙН И АРХИТЕКТУРА ПО ВАСТУ</div>
+    <h1>Дома, в которых красиво жить</h1>
+    <p>Анна Ромео - дизайнер-архитектор и Васту-консультант. С 2010 года в семейной студии создаются проекты квартир, домов и вилл в Европе, Великобритании и ОАЭ. В каждом объекте соединяются архитектура, современный дизайн и Васту, чтобы дом был не только красивым, но и поддерживал тех, кто в нём живёт.</p>
+    <div class="btns">
+      <a class="btn" href="#zayavka">Обсудить проект</a>
+      <a class="btn ghost" href="#projects">Смотреть проекты</a>
+    </div>
+    <div class="facts">
+      <span><b>с 2010 года</b></span>
+      <span><b>более 100</b> проектов</span>
+      <span>Барселона, Лондон, Цюрих, Флоренция, Дубай</span>
+      <span>Luxury Lifestyle Award 2023</span>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Флагман -->
+<section id="flagship">
+  <div class="wrap flag">
+    <div class="text rv-in">
+      <div class="eyebrow">ФЛАГМАН СТУДИИ</div>
+      <h2>Полный дизайн-проект по Васту</h2>
+      <div class="rule"></div>
+      <p>Комплексная работа над домом или квартирой для тех, кто строит с нуля, купил объект «в бетоне» или начинает капитальный ремонт с перепланировкой. Проект ведётся от первого разговора и технического задания до точных чертежей для строителей: планировочные решения с Васту-анализом под ритм семьи, интерьер с конкретной мебелью и светом и полная рабочая документация.</p>
+      <dl>
+        <dt>Что вы получаете</dt>
+        <dd>Полный альбом дизайн-проекта для строительной бригады и комплектации - планировки, визуализации, чертежи электрики, сантехники и отопления, развёртки стен, спецификации мебели, светильников и отделки. Сроки рассчитываются индивидуально по площади.</dd>
+        <dt>Стоимость</dt>
+        <dd><div class="price">от 150 €/м²<small>15 000 ₽/м²</small></div>Точная стоимость определяется после обсуждения и зависит от площади, сложности и страны, где находится объект.</dd>
+      </dl>
+      <a class="btn" href="#zayavka" data-service="дизайн-проект">Обсудить дизайн-проект</a>
+    </div>
+    <div class="mosaic rv-in">
+      <figure><img src="img/flag-holl.jpg" alt="Холл и лестница" loading="lazy"></figure>
+      <figure><img src="img/flag-okno.jpg" alt="Высокие окна с витражами" loading="lazy"></figure>
+      <figure><img src="img/flag-kreslo.jpg" alt="Кресла у стены со светильником" loading="lazy"></figure>
+      <figure><img src="img/flag-spalnya.jpg" alt="Спальня с кроватью под балдахином" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Избранные проекты -->
+<section class="projects" id="projects">
+  <div class="wrap">
+    <div class="phead rv-in">
+      <div>
+        <h2>Избранные проекты</h2>
+        <p class="lead" style="margin-top:18px">Квартиры, дома и виллы, в которых каждое решение выросло из жизни конкретной семьи.</p>
+      </div>
+      <a class="textlink" href="#projects">Смотреть все проекты</a>
+    </div>
+    <div class="cards">
+      <a class="card rv-in" href="#projects">
+        <img src="img/villa-fasad.jpg" alt="Villa Rosa, историческая вилла 1911 года в Барселоне" loading="lazy">
+        <div class="cap"><div class="tag">Барселона · Luxury Lifestyle Award 2023</div><h3>Историческая вилла 1911 года</h3><p>Villa Rosa</p></div>
+      </a>
+      <a class="card rv-in" href="#projects">
+        <img src="img/shveicaria.jpg" alt="Проект в Швейцарии" loading="lazy">
+        <div class="cap"><div class="tag">Швейцария</div><h3>Проект в Швейцарии</h3></div>
+      </a>
+      <a class="card rv-in" href="#projects">
+        <img src="img/florencia.jpg" alt="Проект во Флоренции: коллаж мебели из концепции" loading="lazy">
+        <div class="cap"><div class="tag">Италия</div><h3>Проект во Флоренции</h3></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Подход и Villa Rosa -->
+<section class="approach dark" id="about">
+  <div class="wrap">
+    <div class="eyebrow rv-in">ПОДХОД</div>
+    <h2 class="rv-in" style="margin-top:18px">Красота пространства - это гармония по законам Васту и безупречный вкус дизайнера</h2>
+    <div class="grid">
+      <div class="rv-in">
+        <p>Пространство, в котором живут люди, влияет на их жизнь, когда с ним есть осознанный контакт. Работа происходит изнутри наружу: обращая внимание на зону дома, человек начинает видеть и ту сферу жизни, которая с ней связана.</p>
+        <p>Мой подход опирается на взгляд архитектора и практика. Сначала прорабатываются планировка и функция: где расположены спальни, гостиная, кухня и лестница. Затем выстраиваются цвет, свет, материалы и форма мебели. Васту в проектах студии работает через само пространство, поэтому дом остаётся современным и красивым, без превращения в эзотерический интерьер. Каждое решение объясняется по сути: что, где и зачем.</p>
+        <div class="pillars">
+          <div><span>I</span><p><b>Планировка</b>С неё начинается любое решение: где какое помещение и как семья движется по дому.</p></div>
+          <div><span>II</span><p><b>Цвет</b>Палитра каждой комнаты подбирается по её зоне и по вкусу хозяев.</p></div>
+          <div><span>III</span><p><b>Свет и материалы</b>Натуральные фактуры, свет, мебель и искусство - часть архитектурного решения, а не декор сверху.</p></div>
+        </div>
+      </div>
+      <div class="rv-in">
+        <div class="video" id="video" role="button" tabindex="0" aria-label="Смотреть видео о Villa Rosa">
+          <img src="img/podhod-poster.jpg" alt="Villa Rosa, гостиная с камином" loading="lazy">
+          <div class="play"></div>
+        </div>
+        <p class="vcap">Villa Rosa - историческая вилла 1911 года в Барселоне, семейный дом Анны Ромео. Интерьер виллы Анна разработала сама, и в 2023 году он получил премию Luxury Lifestyle Award как лучший интерьер виллы класса люкс в Барселоне.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Другие форматы -->
+<section class="formats" id="formats">
+  <div class="wrap">
+    <h2 class="rv-in">Другие форматы работы</h2>
+    <div class="grid">
+      <article class="fcard rv-in">
+        <figure class="page"><img src="img/koncepcia.jpg" alt="Страница Васту дизайн-концепции: материалы и отделка кухни" loading="lazy"></figure>
+        <div class="body">
+          <h3>Васту дизайн-концепция</h3>
+          <p>Большая персональная инструкция по квартире или дому для тех, кто готовится к ремонту или уже его делает. Проработка дома зона за зоной: схемы покраски стен, палитры, материалы, мудборды и коллажи мебели. С этим альбомом можно делать ремонт самостоятельно или передать его своему дизайнеру.</p>
+          <div class="fprice">от 2 000 ₽/м² <span style="font-size:18px;color:var(--ink-soft)">· 20 €/м²</span></div>
+          <a class="btn" href="#zayavka" data-service="дизайн-концепция">Заказать дизайн-концепцию</a>
+        </div>
+      </article>
+      <article class="fcard rv-in">
+        <figure><img src="img/dekor.jpg" alt="Мебель и свет в гостиной" loading="lazy"></figure>
+        <div class="body">
+          <h3>Проект декорирования</h3>
+          <p>Квартира в white box, новостройка или европейская квартира, где строительные чертежи не нужны, а требуются цвет стен и полная комплектация. Подбор конкретной мебели, света, ковров, штор, текстиля, картин и декора под ваш бюджет.</p>
+          <div class="fprice">от 50 €/м² <span style="font-size:18px;color:var(--ink-soft)">· 5 000 ₽/м²</span></div>
+          <a class="btn" href="#zayavka" data-service="декорирование">Обсудить проект декорирования</a>
+        </div>
+      </article>
+      <article class="fcard rv-in">
+        <figure><img src="img/konsultacia.jpg" alt="Комод с синей росписью" loading="lazy"></figure>
+        <div class="body">
+          <h3>Васту-консультация</h3>
+          <p>Ремонт уже сделан, ломать и перестраивать ничего не планируется. Разбор дома по вашему запросу, сильные и ослабленные зоны, понятные шаги без ремонта.</p>
+          <div class="fprice">от 30 000 ₽ <span style="font-size:18px;color:var(--ink-soft)">· 300 €</span></div>
+          <a class="btn" href="#zayavka" data-service="консультация">Записаться на консультацию</a>
+        </div>
+      </article>
+    </div>
+    <div class="all"><a class="textlink" href="#formats">Все услуги и цены</a></div>
+  </div>
+</section>
+
+<!-- 6. Отзывы -->
+<section class="reviews">
+  <div class="wrap">
+    <h2 class="rv-in">Что говорят клиенты и коллеги</h2>
+    <div class="rv">
+      <blockquote class="rv-in"><p>Я очень боялась ошибиться с новым домом - чужая страна, всё с нуля. Мы сделали планировку, подобрали зоны, цвета, материалы. И я впервые почувствовала, что это мой дом. Не просто жильё, а место, где я могу быть собой. Это вообще другое чувство.</p><cite>Переехала в другую страну</cite></blockquote>
+      <blockquote class="rv-in"><p>Анна - это космос. Я дизайнер, и думала, что понимаю в пространствах. Но Вы научили меня видеть вообще другие смыслы. Мы делали проект для клиента, и он сам потом сказал: не просто красиво, как будто про меня.</p><cite>Дизайнер, о совместной работе</cite></blockquote>
+      <blockquote class="rv-in"><p>Я интересуюсь всем, что помогает глубже понять себя. И Васту оказался неожиданно точным. Не было ничего эзотерического. Но я наконец поняла, почему мне тревожно было сидеть дома. Место силы можно создать - и я теперь знаю как.</p><cite>Девушка, 25 лет</cite></blockquote>
+      <blockquote class="rv-in"><p>Самое главное - очень важен для меня подход специалиста. Потому что часто сталкиваюсь с тем, что вот так вот абсолютно категорично: «Надо это переделать, то переделать…» Очень для меня важно - это полезные прикладные рекомендации: что сделать для того, чтобы гармонизировать пространство.</p><cite>Дизайнер, о личных границах с клиентами</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Обучение -->
+<section class="learn" id="learn">
+  <div class="wrap box">
+    <div class="rv-in">
+      <h2>Обучение</h2>
+      <p class="lead" style="margin-top:18px">Для тех, кто хочет разобраться в Васту самостоятельно или добавить этот инструмент в свою профессию.</p>
+    </div>
+    <div class="rv-in">
+      <ul>
+        <li><b>Набор открыт: «Васту-дизайн»</b><span>Курс на 2,5 месяца. Второй поток стартует в апреле 2027, открыта предзапись.</span></li>
+        <li><b>Курсы в записи: «Васту для бизнеса»</b><span>Можно купить и начать сразу.</span></li>
+      </ul>
+      <a class="btn ghost" href="#learn">Перейти к обучению</a>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Форма -->
+<section class="form dark" id="zayavka">
+  <div class="wrap box">
+    <div class="rv-in">
+      <h2>Расскажите о вашем доме</h2>
+      <div class="rule"></div>
+      <p class="lead">Оставьте заявку - с вами свяжутся, уточнят задачу и подскажут, какой формат подойдёт.</p>
+    </div>
+    <form id="form" class="rv-in" novalidate>
+      <div><label for="f-name">Имя</label><input id="f-name" name="name" autocomplete="name" required></div>
+      <div><label for="f-contact">Как с вами связаться</label><input id="f-contact" name="contact" placeholder="Телефон, WhatsApp или Telegram" required></div>
+      <div class="full"><label for="f-service">Что вас интересует</label>
+        <select id="f-service" name="service">
+          <option value="">Выберите</option>
+          <option>дизайн-концепция</option><option>дизайн-проект</option><option>декорирование</option><option>консультация</option><option>проект дома</option><option>подбор объекта</option><option>коммерческое пространство</option><option>консультация для дизайнеров</option><option>особый проект</option><option>обучение</option><option>другое</option>
+        </select></div>
+      <div class="full"><label>Объект</label>
+        <div class="chips">
+          <input type="radio" name="obj" id="o1" value="квартира"><label for="o1">квартира</label>
+          <input type="radio" name="obj" id="o2" value="дом"><label for="o2">дом</label>
+          <input type="radio" name="obj" id="o3" value="коммерция"><label for="o3">коммерция</label>
+        </div></div>
+      <div class="full"><label for="f-city">Город и площадь, м²</label><input id="f-city" name="city"></div>
+      <div class="full"><label>На каком этапе</label>
+        <div class="chips">
+          <input type="radio" name="stage" id="s1" value="в бетоне"><label for="s1">«в бетоне»</label>
+          <input type="radio" name="stage" id="s2" value="ремонт идёт"><label for="s2">ремонт идёт</label>
+          <input type="radio" name="stage" id="s3" value="ремонт готов"><label for="s3">ремонт готов</label>
+          <input type="radio" name="stage" id="s4" value="выбираю объект"><label for="s4">выбираю объект</label>
+        </div></div>
+      <div class="full"><label for="f-task">Коротко о задаче (необязательно)</label><textarea id="f-task" name="task" placeholder="Например: идёт ремонт, мебель ещё не заказана, стены не покрашены"></textarea></div>
+      <div class="full consent"><input type="checkbox" id="f-ok" required><span>Согласие на <a href="#">обработку персональных данных</a> и <a href="#">политику конфиденциальности</a></span></div>
+      <div class="full"><button class="btn" type="submit">Отправить заявку</button></div>
+      <div class="thanks">Спасибо! Заявка получена, с вами свяжутся и уточнят детали.</div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="logo" href="#top">ANNA ROMEO<small>ДИЗАЙН И АРХИТЕКТУРА ПО ВАСТУ</small></a>
+        <p style="margin-top:22px;max-width:36ch">Конструктор Васту-карты: постройте карту своего дома онлайн.</p>
+      </div>
+      <nav aria-label="Разделы сайта">
+        <a href="#projects">Проекты</a><a href="#formats">Услуги и цены</a><a href="#learn">Обучение</a><a href="https://karta.annaromeovastu.com" target="_blank" rel="noopener">Конструктор карты</a><a href="#about">Об Анне</a>
+      </nav>
+      <div>
+        <p>annaromeostudio@gmail.com<br>+34 674 594 647</p>
+        <p style="margin-top:16px;font-size:13px">ИП Чистякова Елена Яковлевна<br>ИНН 614334916160 · ОГРНИП 322930100040113</p>
+      </div>
+    </div>
+    <div class="legal"><span>© 2026 Anna Romeo</span><a href="#">Договор-оферта</a><a href="#">Политика конфиденциальности</a><a href="#">Согласие на обработку персональных данных</a></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var hdr=document.getElementById('hdr'),hero=document.querySelector('.hero');
+  function onScroll(){hdr.classList.toggle('solid',window.scrollY>hero.offsetHeight-90||document.getElementById('mnav').classList.contains('open'))}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  var b=document.getElementById('burger'),m=document.getElementById('mnav');
+  b.addEventListener('click',function(){m.classList.toggle('open');onScroll()});
+  m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open');onScroll()})});
+  document.querySelectorAll('[data-service]').forEach(function(a){a.addEventListener('click',function(){document.getElementById('f-service').value=a.getAttribute('data-service')})});
+  var v=document.getElementById('video');
+  function play(){if(v.querySelector('iframe'))return;v.innerHTML='<iframe src="https://player.vimeo.com/video/1101855569?autoplay=1&title=0&byline=0&portrait=0&dnt=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Villa Rosa"></iframe>'}
+  v.addEventListener('click',play);v.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();play()}});
+  document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();var f=e.target;if(!f.checkValidity()){f.reportValidity();return}f.classList.add('sent')});
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('on');io.unobserve(en.target)}})},{rootMargin:'0px 0px -8% 0px'});document.querySelectorAll('.rv-in').forEach(function(el){io.observe(el)})}else{document.querySelectorAll('.rv-in').forEach(function(el){el.classList.add('on')})}
+})();
+</script>
+</body>
+</html>
