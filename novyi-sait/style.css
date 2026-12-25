@@ -306,6 +306,7 @@ section{padding:clamp(68px,9vw,132px) 0}
 .approach h2{max-width:26ch}
 .approach .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,92px);margin-top:clamp(36px,5vw,60px);align-items:start}
 .approach p{color:var(--on-dark-soft);margin-bottom:18px}
+.approach .formula{margin:22px 0 0;max-width:46ch;color:var(--gold)}
 .pillars{margin-top:30px;display:grid;border-top:1px solid var(--burgundy-line)}
 .pillars div{padding:20px 0;border-bottom:1px solid var(--burgundy-line);display:grid;grid-template-columns:36px 1fr;gap:14px}
 .pillars span{font-family:var(--serif);font-size:22px;color:var(--gold)}
