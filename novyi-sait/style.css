@@ -602,6 +602,12 @@ section{padding:clamp(68px,9vw,132px) 0}
     linear-gradient(180deg,rgba(28,14,15,0) 0%,rgba(28,14,15,0) 56%,rgba(28,14,15,.52) 78%,rgba(28,14,15,.88) 100%),
     radial-gradient(ellipse 68% 58% at 14% 84%,rgba(28,14,15,.68) 0%,rgba(28,14,15,.28) 52%,rgba(28,14,15,0) 80%);
 }
+.proj-cover.cover-light::after{
+  background:
+    linear-gradient(180deg,rgba(28,14,15,0) 0%,rgba(28,14,15,.12) 34%,rgba(28,14,15,.6) 74%,rgba(28,14,15,.9) 100%),
+    linear-gradient(90deg,rgba(28,14,15,.72) 0%,rgba(28,14,15,.5) 30%,rgba(28,14,15,0) 62%);
+}
+.proj-cover.cover-low>img{object-position:50% 78%}
 .proj-cover .wrap{position:relative;z-index:2;width:100%;padding-top:48px;padding-bottom:clamp(36px,5vw,64px)}
 .proj-cover .eyebrow{color:#F5EBCB;text-shadow:0 1px 10px rgba(0,0,0,.6)}
 .proj-cover h1{margin-top:12px;max-width:16ch;text-shadow:0 2px 14px rgba(0,0,0,.4)}
@@ -855,6 +861,7 @@ footer .legal a{text-decoration:none}
   .svc-index{grid-template-columns:repeat(2,minmax(0,1fr))}
   .aw-grid{grid-template-columns:1fr}
   .flag,.approach .grid,.learn .box,.form .box,.pfeature,.proj-cover-split .split,.proj-story,.special-grid,.edu-grid,.about-grid{grid-template-columns:1fr}
+  .about-grid .about-photos{order:-1;max-width:560px}
   .konc-layout{
     grid-template-columns:1fr;
     grid-template-areas:
