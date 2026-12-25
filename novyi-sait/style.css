@@ -281,6 +281,19 @@ section{padding:clamp(68px,9vw,132px) 0}
 .mosaic figure:nth-child(4){grid-column:span 2;aspect-ratio:16/10}
 
 /* projects (home) */
+.awards{background:var(--burgundy);color:var(--on-dark)}
+.awards h2{margin-top:16px;max-width:17em}
+.aw-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(32px,5vw,80px);align-items:center;margin-top:clamp(32px,4.5vw,60px)}
+.aw-photo img{display:block;width:100%;height:auto}
+.aw-photo figcaption{margin-top:12px;font-size:14px;color:var(--on-dark-soft)}
+.aw{display:grid;grid-template-columns:112px 1fr;gap:clamp(20px,2.4vw,36px);align-items:center;padding:26px 0;border-top:1px solid var(--burgundy-line)}
+.aw:first-child{border-top:0;padding-top:0}
+.aw img{display:block;width:100%;height:auto}
+.aw:first-child img{width:84px;margin:0 auto}
+.aw h3{font-size:clamp(26px,2.5vw,36px);line-height:1.12;color:var(--on-dark)}
+.aw .aw-year{color:var(--gold);margin:8px 0 6px;font-size:15px}
+.aw p{color:var(--on-dark-soft);font-size:16px}
+.aw-list .btn{margin-top:22px}
 .projects{background:var(--cream-2)}
 .phead{display:flex;justify-content:space-between;align-items:end;gap:28px;margin-bottom:clamp(32px,5vw,60px);flex-wrap:wrap}
 .cards{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:clamp(14px,1.6vw,22px)}
@@ -534,6 +547,8 @@ section{padding:clamp(68px,9vw,132px) 0}
 .other-item p{color:var(--ink-soft);max-width:60ch;font-size:16px}
 .other-item p+p{margin-top:10px}
 .other-item a.inline-link{color:var(--burgundy);text-decoration:none;border-bottom:1px solid var(--gold-deep);padding-bottom:1px;font-weight:500}
+.other-quiet{margin-top:32px;font-size:15px;color:var(--ink-soft);max-width:70ch}
+.other-quiet a.inline-link{color:var(--burgundy);text-decoration:none;border-bottom:1px solid var(--gold-deep);padding-bottom:1px}
 .other-item .other-aside{display:flex;flex-direction:column;align-items:flex-start;gap:16px}
 .other-item .other-price{font-family:var(--serif);font-size:clamp(28px,2.8vw,38px);color:var(--ink);line-height:1.15}
 .other-item .other-price small{font-family:var(--sans);font-size:14.5px;color:var(--ink-soft);display:block;margin-top:4px}
@@ -838,6 +853,7 @@ footer .legal a{text-decoration:none}
 
 @media (max-width:960px){
   .svc-index{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .aw-grid{grid-template-columns:1fr}
   .flag,.approach .grid,.learn .box,.form .box,.pfeature,.proj-cover-split .split,.proj-story,.special-grid,.edu-grid,.about-grid{grid-template-columns:1fr}
   .konc-layout{
     grid-template-columns:1fr;
